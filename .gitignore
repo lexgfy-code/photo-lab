@@ -1,0 +1,16 @@
+# 模型文件（体积大，不入库）
+models/*.onnx
+models/*.pth
+models/*.bak
+
+# 个人照片与中间产物
+样例/
+结果/
+测试输出/
+*.jpg
+*.jpeg
+*.png
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,26 @@
+{
+ "mode": "portrait",
+ "params": {
+  "exposure": 0.0,
+  "temp": 0.04,
+  "tint": 0.0,
+  "highlights": -0.2,
+  "shadows": 0.15,
+  "whites": 0.0,
+  "blacks": 0.02,
+  "contrast": 0.16,
+  "dehaze": 0.0,
+  "vibrance": 0.1,
+  "saturation": -0.05,
+  "blue": 0.0,
+  "green": 0.0,
+  "clarity": 0.08,
+  "smooth": 0.28,
+  "skin_light": 0.18,
+  "feature_light": 0.2,
+  "glow": 0.05,
+  "sharpen": 0.35,
+  "denoise": 0.06,
+  "vignette": 0.0
+ }
+}

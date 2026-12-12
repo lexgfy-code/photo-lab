@@ -1,0 +1,26 @@
+{
+ "mode": "landscape",
+ "params": {
+  "exposure": 0.0,
+  "temp": -0.03,
+  "tint": 0.0,
+  "highlights": -0.3,
+  "shadows": 0.22,
+  "whites": 0.05,
+  "blacks": -0.05,
+  "contrast": 0.12,
+  "dehaze": 0.25,
+  "vibrance": 0.2,
+  "saturation": 0.0,
+  "blue": 0.3,
+  "green": 0.18,
+  "clarity": 0.18,
+  "smooth": 0.0,
+  "skin_light": 0.0,
+  "feature_light": 0.0,
+  "glow": 0.0,
+  "sharpen": 0.22,
+  "denoise": 0.06,
+  "vignette": 0.16
+ }
+}
